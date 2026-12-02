@@ -1,6 +1,6 @@
 ﻿
 
-Professional Project Summary
+Professional Project Summar
 This project implements a real-time telemetry streaming dashboard using C#, ASP.NET Core, SignalR, and WebSockets. The system simulates frame-level data produced by an AI-driven vision system and streams live telemetry metrics from the backend server to a browser-based dashboard.
 The application establishes a persistent WebSocket connection between the browser and the ASP.NET Core server through SignalR, enabling the server to push updates to connected clients continuously without requiring page refreshes. Every second, the backend service generates simulated frame data and performance telemetry (such as frame rate, processing latency, and dropped frames) and broadcasts this information to the dashboard.
 The system demonstrates a complete real-time streaming architecture, including a backend telemetry generator, a SignalR communication hub, a WebSocket-based server pipeline, and a live browser dashboard capable of updating instantly as new data is received.
